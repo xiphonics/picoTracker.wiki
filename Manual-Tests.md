@@ -1,5 +1,5 @@
 
-# Smoketest checklist
+# Smoke test checklist
 
 ## Projects
 
@@ -23,4 +23,14 @@
 1. Play back "Tardline" correctly
 1. Play back "single cycles ac" correctly
 1. While playing back navigate to mixer screen
+1. On mixer screen change up/down channel volumes, change master volume
+1. Render mixdown, stop after 20sec, restart and render to end
+1. Render stems, stop after 20 sec, restart and render to end
+
+
+## Device
+
+1. Test HP Low, HP High, Line out
+2. 
+
 
