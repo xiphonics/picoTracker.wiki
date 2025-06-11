@@ -5,7 +5,6 @@
 
 1. Boots into last loaded project
 1. Can make new project
-1. Prevented from navigating away while unnamed project
 1. Can edit name of project
 1. Can create random name
 1. Can save project
