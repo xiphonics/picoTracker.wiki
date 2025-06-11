@@ -1,3 +1,3 @@
 Welcome to the picoTracker wiki!
 
-[Manual Tests]
+[Manual Tests](manual-tests)
