@@ -75,17 +75,12 @@ This document outlines a comprehensive set of smoke tests for verifying the core
 ## Device
 
 1. **Audio Output**
-   - Test HP (Headphone) output
-   - Test Line out
-   - Test both HP Low and HP High gain settings
+   - Test HP Low & High (Headphone), Test Line out settings
    - Verify no clipping at maximum volume
-   - Test mono compatibility
 
 2. **Hardware Controls**
    - Test all physical buttons
-   - Test encoder rotation and push
-   - Verify LED feedback
-   - Test power management (sleep/wake)
+   - Test previous project reloaded on power off/on (allow autosave more than 60sec to save prev open project)
 
 ## MIDI Functionality
 
@@ -101,59 +96,34 @@ This document outlines a comprehensive set of smoke tests for verifying the core
    - Test MIDI CC parameter control
    - Check MIDI learn functionality
 
-3. **MIDI Controllers**
-   - Test Novation Launchpad Mini Mk3 integration
-   - Verify LED feedback
-   - Test chain triggering
-   - Check button mapping
 
 ## UI/UX
 
 1. **Screen Navigation**
    - Test all screen transitions
    - Verify focus management between UI elements
-   - Test keyboard shortcuts
+   - Test key combos
    - Check context-sensitive help
 
-2. **Thread Safety**
+2. **Multicore Safety**
    - Verify no UI freezes during heavy processing
-   - Check for race conditions between audio and UI threads
-   - Test rapid UI updates during playback
+   - Test rapid UI updates during playback (eg. mixer screen)
 
 ## File Operations
 
 1. **Sample Management**
-   - Import multiple samples in sequence
-   - Test sample trimming/normalization
+   - Import multiple samples while staying in the import browser
    - Verify sample playback at different pitches
    - Check memory usage with large samples
 
-2. **Project Management**
-   - Create multiple projects
-   - Copy/paste between projects
-   - Verify project integrity after save/load
 
 ## Performance
 
 1. **CPU Usage**
-   - Monitor CPU usage during playback
-   - Test with maximum polyphony
-   - Check for audio dropouts
-
-2. **Memory Management**
-   - Test with large projects
-   - Verify proper cleanup after object deletion
-   - Check for memory leaks
+   - Check for audio dropouts with Tardline and SingleCyclesAc
 
 ## Error Handling
 
 1. **File Operations**
-   - Test loading corrupted project files
-   - Verify graceful handling of missing samples
-   - Test disk full scenarios
-
-2. **MIDI**
-   - Test with invalid MIDI data
-   - Verify handling of MIDI buffer overflows
-   - Test with multiple MIDI devices connected
-
+   - Test loading project with corrupted data file 
+   - Verify graceful handling of missing samples (assign a sample and then remove it from project samples subdir)
