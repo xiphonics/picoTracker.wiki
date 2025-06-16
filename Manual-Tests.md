@@ -86,15 +86,12 @@ This document outlines a comprehensive set of smoke tests for verifying the core
 
 1. **MIDI Clock Sync**
    - Test internal clock mode
-   - Test external MIDI clock sync
-   - Verify tempo calculation from MIDI clock
-   - Test MIDI start/stop/continue messages
+   - Test sending external MIDI clock sync
+   - Test sending MIDI start/stop/continue messages
 
 2. **MIDI Control**
-   - Test MIDI note input
-   - Verify MIDI channel routing
-   - Test MIDI CC parameter control
-   - Check MIDI learn functionality
+   - Test MIDI note input (upto 8 polyphonic)
+   - Test receiving MIDI start/stop/continue messages
 
 
 ## UI/UX
